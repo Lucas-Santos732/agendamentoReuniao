@@ -1,0 +1,18 @@
+[2025-12-02 03:53:23] Error: Undefined constant "App\Controller\ioh" in /home/luck/repository/agendamentoReuniao/Api/src/Controller/UsuarioController.php:19
+[2025-12-02 03:55:06] Error: Undefined constant "App\Controller\ioh" in /home/luck/repository/agendamentoReuniao/Api/src/Controller/UsuarioController.php:19
+[2025-12-02 03:55:27] Error: Undefined constant "App\Controller\ioh" in /home/luck/repository/agendamentoReuniao/Api/src/Controller/UsuarioController.php:19
+[2025-12-02 03:55:45] Error: Undefined constant "App\Controller\ioh" in /home/luck/repository/agendamentoReuniao/Api/src/Controller/UsuarioController.php:19
+[2025-12-02 03:56:22] Error: Undefined constant "App\Controller\ioh" in /home/luck/repository/agendamentoReuniao/Api/src/Controller/UsuarioController.php:19
+[2025-12-02 03:56:36] Error: Undefined constant "App\Controller\ioh" in /home/luck/repository/agendamentoReuniao/Api/src/Controller/UsuarioController.php:19
+[2025-12-02 03:58:41] Error: Undefined constant "App\Controller\ioh" in /home/luck/repository/agendamentoReuniao/Api/src/Controller/UsuarioController.php:19
+[2025-12-02 03:59:02] Error: Undefined constant "App\Controller\ioh" in /home/luck/repository/agendamentoReuniao/Api/src/Controller/UsuarioController.php:19
+[2025-12-02 04:05:17] Error: Undefined constant "App\Controller\ioh" in /home/luck/repository/agendamentoReuniao/Api/src/Controller/UsuarioController.php:18
+[2025-12-02 04:12:26] Error: Undefined constant "App\Controller\ioh" in /home/luck/repository/agendamentoReuniao/Api/src/Controller/UsuarioController.php:18
+[2025-12-02 04:16:41] Error: Undefined constant "App\Controller\ioh" in /home/luck/repository/agendamentoReuniao/Api/src/Controller/UsuarioController.php:18
+[2025-12-02 04:17:03] Error: Undefined constant "App\Controller\ioh" in /home/luck/repository/agendamentoReuniao/Api/src/Controller/UsuarioController.php:18
+[2025-12-02 18:57:27] Error: Class "App\Config\Database" not found in /home/luck/repository/agendamentoReuniao/Api/src/Controller/UsuarioController.php:17
+[2025-12-02 19:04:06] Error: Erro de Conexão com o Banco: could not find driver in /home/luck/repository/agendamentoReuniao/Api/src/Config/Database.php:43
+[2025-12-02 19:09:04] Error: Erro de Conexão com o Banco: could not find driver in /home/luck/repository/agendamentoReuniao/Api/src/Config/Database.php:43
+[2025-12-02 19:09:06] Error: Erro de Conexão com o Banco: could not find driver in /home/luck/repository/agendamentoReuniao/Api/src/Config/Database.php:43
+[2025-12-02 19:09:07] Error: Erro de Conexão com o Banco: could not find driver in /home/luck/repository/agendamentoReuniao/Api/src/Config/Database.php:43
+[2025-12-02 19:09:09] Error: Erro de Conexão com o Banco: could not find driver in /home/luck/repository/agendamentoReuniao/Api/src/Config/Database.php:43

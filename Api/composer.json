@@ -1,0 +1,18 @@
+{
+    "name": "luck/agendamento-reuniao",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Lucas-Santos732",
+            "email": "lucassouza21ls991@gmail.com"
+        }
+    ],
+    "require": {
+        "bramus/router": "^1.6",
+        "vlucas/phpdotenv": "^5.6"
+    }
+}
